@@ -1,6 +1,6 @@
 ---
 # defaults file for glab
-glab_ver: 1.133.0
+glab_ver: 1.134.0
 glab_mirror: https://gitlab.com/gitlab-org/cli/-/releases
 glab_arch_map:
   aarch64: arm64
@@ -1899,3 +1899,21 @@ glab_checksums:
     windows_386: sha256:d61d312aba91900f9d9c66ec6f78361c7ba90c242f431428c022213c07a99a93
     # https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_windows_amd64.zip
     windows_amd64: sha256:0e8788d3d2f19e54745dae03a254d2b6726ecc033a6977e3b04e895ce8a48a0a
+  # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/checksums.txt
+  1.134.0:
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:a27ab6d53b5500e432fcbbd3eec48e4fdeb72b67c3cbb1f72f0739034df75d1c
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:23d692037f1388e173dd76d569e73f5e58921e1028acbe0a8cc535218c849518
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_armv6.tar.gz
+    linux_armv6: sha256:9e212c6d75f2cbc70075bf7577c8ed0f58fe37db74c83035efb54bba0719eb24
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_arm64.tar.gz
+    linux_arm64: sha256:6947614392e2046ea25578bbe1c34ed1b4bd0a63ba7ad20b9a3e5a0759b8b403
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_386.tar.gz
+    linux_386: sha256:305582ceb358b474be16d8e9af48b4da25a0445d07e553df1e2c7c7d2760188b
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_amd64.tar.gz
+    linux_amd64: sha256:cf27589ab886285a89666d7e58dbd602ece1b54a0d98d99fad1b6b080aa4fa86
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_windows_386.zip
+    windows_386: sha256:a15bde7e875135b5c946abc10c7b6b79288ef2da80b6f686ce89c6e18b634e87
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_windows_amd64.zip
+    windows_amd64: sha256:2b0d6951b783fdb417a8a04979ecf0a6c408780a6aa7552cd59fbd947a028eec
