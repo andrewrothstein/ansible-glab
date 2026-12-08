@@ -34,14 +34,16 @@ dl_ver () {
     curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksum" "$checksum_url"
 
     printf "  %s:\n" "$ver"
-    dl $lchecksum $ver darwin arm64
-    dl $lchecksum $ver darwin amd64
-    dl $lchecksum $ver linux armv6
-    dl $lchecksum $ver linux arm64
-    dl $lchecksum $ver linux 386
-    dl $lchecksum $ver linux amd64
-    dl $lchecksum $ver windows 386 zip
-    dl $lchecksum $ver windows amd64 zip
+    dl "$lchecksum" "$ver" darwin arm64
+    dl "$lchecksum" "$ver" darwin amd64
+    dl "$lchecksum" "$ver" linux armv6
+    dl "$lchecksum" "$ver" linux arm64
+    dl "$lchecksum" "$ver" linux 386
+    dl "$lchecksum" "$ver" linux amd64
+    dl "$lchecksum" "$ver" windows 386 zip
+    dl "$lchecksum" "$ver" windows amd64 zip
 }
 
-dl_ver ${1:-1.134.0}
+for v in "${@:-1.135.0}"; do
+    dl_ver "$v"
+done
