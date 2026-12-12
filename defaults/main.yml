@@ -1,6 +1,6 @@
 ---
 # defaults file for glab
-glab_ver: 1.135.0
+glab_ver: 1.138.0
 glab_mirror: https://gitlab.com/gitlab-org/cli/-/releases
 glab_arch_map:
   aarch64: arm64
@@ -1935,3 +1935,57 @@ glab_checksums:
     windows_386: sha256:149ace7cabe9927b7fcc45c71b60438c0c927e2d35b9b3979601bc9a5851a3ad
     # https://gitlab.com/gitlab-org/cli/-/releases/v1.135.0/downloads/glab_1.135.0_windows_amd64.zip
     windows_amd64: sha256:374b5a56db0ff673bc0fee583b9e6dede1308af9853f10143d17aa540e3c6440
+  # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/checksums.txt
+  1.136.0:
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:edca4800c8dca4443734f0c419fa9bce13efa7290c5d6a01d043f6806eb2f80f
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9ead5097ca282191766dfc263ce5f8f336ba79e66f0809f81f79b1308020e2c5
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_armv6.tar.gz
+    linux_armv6: sha256:45d98db8b76bc0fea16a50ce687fd7751e3c980ae0741306603f0f78ff6da1f7
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_arm64.tar.gz
+    linux_arm64: sha256:bd3dfb355320f8841773e4639edc0126ecdbbbe16aec9650541cf63bf6f77990
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_386.tar.gz
+    linux_386: sha256:ca6a2b7928f1444774d1cb85a8b29abe5a98a823010f62361d61a5e4a043ebb3
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_amd64.tar.gz
+    linux_amd64: sha256:e2fbfd86f1fd4387e43b65390cc4afaaae4b4c35c774c79c12fb1f5cf149d235
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_windows_386.zip
+    windows_386: sha256:ccc9fed36b155d67394b849ed41cc94d2e4cbd93d1ffe4108051d487f75a6324
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_windows_amd64.zip
+    windows_amd64: sha256:9166ff5ce237fc433dbb688486e34cf16f0ef4e6dcaae970f9bd06a29394ac65
+  # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/checksums.txt
+  1.137.0:
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:250bf86cb3ba839498b93bfbe7f98f7df6685de93476f07f78499f105d1d131c
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:390ea6d4d66bcb0c3512ed0aee92c96be4e985755a177016a2adba867663d4c8
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_armv6.tar.gz
+    linux_armv6: sha256:85a87348c06dce10e5143e046f7ad24a36d6e49666944f33922ba874a35488e0
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_arm64.tar.gz
+    linux_arm64: sha256:ad6226b40d33b652085bbba1be0c2d51b7db4a179717a226ebc99d10ad741b43
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_386.tar.gz
+    linux_386: sha256:c84afe0db79f3cd5f02a0eb76bec9f4e7bb9a45a78d5aa7285269b003d189533
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_amd64.tar.gz
+    linux_amd64: sha256:a2804c467dd78646793740aa429cc60655dd257f8e4c5cabbb3e91f5d1fa711b
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_windows_386.zip
+    windows_386: sha256:616239f51a27a4cd181049d0759f272c4ed7161c81ef7b6a3d39c95b9c0bdb62
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_windows_amd64.zip
+    windows_amd64: sha256:48d6e924cd85324293b67704522dcdd4bc59fd0832ff3a778ce6c64d8906674d
+  # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/checksums.txt
+  1.138.0:
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:cb55e007079663a9a5ecb76dc18e546b8c516d187c2d05db500ab5cae9135c18
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2b24e47d386bfe955bf943f70bcca9e30f76d45d8da1d21fbc6829d20760bf2d
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_armv6.tar.gz
+    linux_armv6: sha256:74028471fcf544bdd537a597c7b4898854ba2ffb7681a2cd17fd2e4cd9282745
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_arm64.tar.gz
+    linux_arm64: sha256:568c4b073c3d5c3740e03652e54fdd879424108571c5d4b91313ad1ca2143f93
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_386.tar.gz
+    linux_386: sha256:bfd35623106efe5f484ea16a6dad0ed2b50f09754a822f432fc5a37f0adc5588
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_amd64.tar.gz
+    linux_amd64: sha256:e05114f037d4d93a80003c410473c271421808c2939163d490fc30d4107d9971
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_windows_386.zip
+    windows_386: sha256:dffae7f379b993a66777db7c17f48b5f7fe3dfcf487eb72a4d3e59889d9cb691
+    # https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_windows_amd64.zip
+    windows_amd64: sha256:71861d71896de594bc20cc0dec21067fdd981187b85dafaa32096ab2436dc7af
